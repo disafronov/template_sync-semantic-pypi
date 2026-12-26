@@ -1,2 +1,12 @@
-.github/workflows/publish.yml
+.github/workflows/assign-pr.yaml
+.github/workflows/force-release-pr.yaml
+.github/workflows/force-release-pr.yml
 .github/workflows/publish-rc.yml
+.github/workflows/publish.yml
+.github/workflows/rebase.yaml
+.github/workflows/rebase.yml
+.github/workflows/release.yaml
+.github/workflows/release.yml
+.github/workflows/semantic.yaml
+.github/workflows/validate.yaml
+.github/workflows/validate.yml

@@ -1,3 +1,6 @@
 .github/
 .github/workflows/
+.github/workflows/assign-pr.yml
 .github/workflows/pypi.yml
+.github/workflows/review-pr.yml
+.github/workflows/semantic.yml
